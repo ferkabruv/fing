@@ -1,0 +1,9 @@
+.header {
+  background: linear-gradient(135deg, #4B0082, #7F00FF 45%, #ffff);
+  color: #fff;
+  padding: 1.5rem 1rem;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 1.5rem;
+}

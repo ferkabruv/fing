@@ -1,0 +1,51 @@
+.gift-section {
+  margin-top: 1.5rem;
+}
+
+.gift-card {
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.gift-subtitle {
+  color: #616161;
+  margin-bottom: 1.5rem;
+}
+
+.gift-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 0;
+  color: #7F00FF;
+}
+
+.gift-list-block {
+  margin-top: 2rem;
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #4B0082;
+  }
+}
+
+.gift-ordered-list {
+  padding-left: 1.25rem;
+
+  li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.15);
+  }
+
+  .gift-name {
+    font-weight: 600;
+    display: block;
+  }
+
+  .gift-meta {
+    color: #757575;
+    font-size: 0.9rem;
+  }
+}

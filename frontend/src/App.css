@@ -1,0 +1,18 @@
+.app-root {
+	min-height: 100vh;
+	background: radial-gradient(circle at top, #f8f5ff, #f3f0f9 55%, #ede6ff);
+}
+
+.menu-nav {
+	margin-bottom: 1.5rem;
+	gap: 0.75rem;
+}
+
+.menu-nav .nav-link {
+	color: #4B0082;
+}
+
+.menu-nav .nav-link.active {
+	background-color: #7F00FF;
+	color: #fff;
+}
